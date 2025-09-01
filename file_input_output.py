@@ -1,0 +1,7 @@
+# f = open("Github repo student_report_system","w")
+# f.write("I made a student report system code.")
+# f.close()
+f = open("Github repo student_report_system","r")
+content = f.read()
+print(content)
+f.close()
